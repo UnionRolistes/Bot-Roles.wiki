@@ -1,7 +1,10 @@
-## Warning: 
-Privileged intents and what they mean for you
-❯ If you are on version 11 or earlier
-*Update. We no longer provide support for or add features and bug fixes to version 11.
+### Discord made a blog post about which can be found [here](https://blog.discord.com/the-future-of-bots-on-discord-4e6e050ab52e)
+
+***
+
+
+## Privileged intents and what they mean for you
+
 
 ***
 
@@ -44,5 +47,3 @@ Privileged intents and what they mean for you
 * R2 Discord Developer Portal: https://discord.com/developers/applications
 * R3 Discord Support: https://dis.gd/contact 
 [Source](https://discordjs.guide/popular-topics/intents.html)
-
-### Discord made a blog post about which can be found [here](https://blog.discord.com/the-future-of-bots-on-discord-4e6e050ab52e)
