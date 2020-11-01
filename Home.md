@@ -11,9 +11,9 @@ Fonctionnalité du Bot Discord De UnionRolistes.fr, opensources
 
 Table of contents:
 
-> Installation
+> [[Installation|Installation]]
 
-> PM2
+> [[PM2|PM2]]
 
 > [[Discord Intents|Discord Gateway Intents]]
 
