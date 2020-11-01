@@ -9,7 +9,12 @@
 
 Fonctionnalité du Bot Discord De UnionRolistes.fr, opensources
 
-> Table of contents: 
+Table of contents:
+
 > Installation
+
 > PM2
 
+> Discord Intents
+
+***
