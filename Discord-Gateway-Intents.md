@@ -32,7 +32,7 @@
 ***
 
 ❯ Symptoms you might be experiencing right now:
-* member caches are empty (or only have very few entries)
+* member caches are empty (or only have very few entries) (This is what happend at this bot)
 * user cache is empty (or has only very few entries)
 * fetching members times out
 * all members appear to be offline
