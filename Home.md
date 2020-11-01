@@ -15,6 +15,6 @@ Table of contents:
 
 > PM2
 
-> [Discord Gateway Intents](Discord Gateway Intents)
+[[Discord Intents|Discord Gateway Intents]]
 
 ***
